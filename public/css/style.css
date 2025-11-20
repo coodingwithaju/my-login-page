@@ -1,0 +1,58 @@
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#main {
+    padding: 50px;
+    text-align: center;
+}
+
+#UserName {
+    position: relative;
+    bottom: 5px;
+    width: 180px;
+    height: 20px;
+}
+
+#password {
+    position: relative;
+    top: 5px;
+    width: 180px;
+    height: 20px;
+}
+
+#Sing_In {
+    position: relative;
+    top: 30px;
+    left: 00px;
+    width: 190px;
+    height: 30px;
+    border-radius: 15px;
+}
+
+#Sing_Up {
+    position: relative;
+    top: 20px;
+    height: 30px;
+    right: 95px;
+
+}
+
+#forget_password {
+    position: relative;
+    top: 20px;
+    height: 30px;
+    right: 95px;
+    width: 120px;
+
+}
+
+#sign__up {
+    text-align: center;
+}
+
+#forget__password {
+    text-align: center;
+}
